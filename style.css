@@ -1,0 +1,23 @@
+table {
+    width: 90%;
+    margin: auto;
+}
+
+th {
+    background-color: #007bff;
+    color: white;
+    padding: 20px;
+    border: 1px solid #0e0808;
+}
+
+td {
+    padding: 10px;
+    text-align: center;
+    border: 1px solid #0d0808;
+}
+#heading{
+    text-align: center;
+}
+body{
+    background-color: rgb(165, 200, 230);
+}
